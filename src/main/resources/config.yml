@@ -1,0 +1,33 @@
+# CivCraft Configuration
+
+economy:
+  # Starting treasury for newly founded civilizations
+  starting-treasury: 100.0
+  # Gold cost to found a new town
+  town-found-cost: 50.0
+  # Gold upkeep deducted per town every 10 minutes
+  town-upkeep: 5.0
+
+towns:
+  # Default maximum chunk claims per town
+  default-max-claims: 8
+
+research:
+  # How often science ticks (seconds). Default: 300 = 5 minutes
+  tick-interval-seconds: 300
+  # Base science points earned per tick
+  base-science: 1
+
+war:
+  # Whether enemies can break/place blocks in territory during war
+  war-allows-block-break: true
+
+protection:
+  # Enable town land protection (prevents outsiders from building/breaking)
+  enable-land-protection: true
+  # Whether unclaimed wilderness is open to all
+  wilderness-open: true
+
+messages:
+  # Color code prefix for CivCraft messages
+  prefix: "&6[CivCraft] "
